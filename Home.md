@@ -35,7 +35,7 @@
 
 在OpenGL中，我们定义顶点是直接给定具体的坐标值，由OpenGL计算在屏幕中的具体位置。但是在显示设备中，是由一个一个的像素点构成的；其中像素点又由三个颜色(R,G,B)构成。因此就涉及到当前图形在屏幕中由哪些像素来显示的问题。如下图所示：
 
-![image-20220808102813191](C:\Users\123\AppData\Roaming\Typora\typora-user-images\image-20220808102813191.png)
+![image-20220808102813191.png](https://s2.loli.net/2022/08/08/8WvhBrbu3kjXoaG.png)
 
 光栅化：光栅化就是计算OpenGL坐标系上的图形由当前屏幕中的哪些像素来显示的过程。
 
