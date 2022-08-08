@@ -39,7 +39,7 @@
 
 光栅化：光栅化就是计算OpenGL坐标系上的图形由当前屏幕中的哪些像素来显示的过程。
 
-![image-20220808102648052](C:\Users\123\AppData\Roaming\Typora\typora-user-images\image-20220808102648052.png)
+![image-20220808102648052.png](https://s2.loli.net/2022/08/08/ODYXKwCvZc1AuVH.png)
 
 
 
